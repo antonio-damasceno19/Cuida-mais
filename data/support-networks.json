@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Centro de Referência da Mulher",
+    "category": "Violência",
+    "address": "Centro",
+    "phone": "(11) 3230-1000",
+    "description": "Acolhimento, orientação e encaminhamento para mulheres em situação de violência."
+  },
+  {
+    "id": 2,
+    "name": "Defensoria Pública",
+    "category": "Jurídico",
+    "address": "Região central",
+    "phone": "129",
+    "description": "Orientação jurídica gratuita e acompanhamento de processos."
+  },
+  {
+    "id": 3,
+    "name": "Unidade de Saúde da Mulher",
+    "category": "Saúde",
+    "address": "Zona Norte",
+    "phone": "(11) 3768-4400",
+    "description": "Atendimento integral à saúde física e emocional."
+  }
+]
