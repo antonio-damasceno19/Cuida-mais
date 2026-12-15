@@ -5,10 +5,12 @@ Front-end React/Vite para uma rede de apoio e inclusão de mulheres.
 ## Executar
 
 ```powershell
-npm.cmd install
-Copy-Item .env.example .env
+npm.cmd ci
+npm.cmd run build
 npm.cmd run server
 ```
+
+O comando `npm.cmd run build` gera a pasta `dist` antes de iniciar o servidor. As dependências são restauradas pelo `package-lock.json`; não é necessário versionar `node_modules`.
 
 Para desenvolvimento com atualização automática:
 
@@ -17,7 +19,7 @@ npm.cmd run dev
 npm.cmd run server
 ```
 
-Edite o `.env` com a URL da API da Sprint 1, se necessário.
+Edite o `.env` com a URL da API da Sprint 1, se necessário. Não publique o `.env` caso contenha credenciais ou dados privados; use `.env.example` como modelo.
 
 ## Integração
 
